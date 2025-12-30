@@ -13,7 +13,7 @@ canvas{display:block}
   backdrop-filter:blur(10px);
   color:#d9f3ff;font-size:13px;min-width:260px;
 }
-.arn{color:#ffb366}
+.warn{color:#ffb366}
 .bad{color:#ff8a8a}
 .good{color:#9ff0ff}
 </style>
